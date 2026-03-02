@@ -4,6 +4,7 @@
 > 
 > **Reference**: See `DESIGN_DOCUMENT.md` for complete design specifications.
 
+
 ---
 
 ## 📋 Task Overview
